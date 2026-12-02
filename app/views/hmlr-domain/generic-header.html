@@ -1,0 +1,61 @@
+{% extends "govuk-prototype-kit/layouts/unbranded.html" %}
+
+{% block pageTitle %}
+  Unbranded page template – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block header %}
+
+<div class="govuk-generic-header">
+  <div class="govuk-generic-header__container govuk-width-container">
+    <div class="govuk-generic-header__logo">
+      <a href="#" class="govuk-generic-header__homepage-link">
+        <svg width="28" height="30" viewBox="0 0 28 30" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="13.5549" cy="4.21349" r="4.21349" />
+          <circle cx="13.5549" cy="25.7865" r="4.21349" />
+          <circle cx="22.8963" cy="9.6068" r="4.21349" />
+          <circle cx="4.2135" cy="20.3932" r="4.21349" />
+          <circle cx="22.8963" cy="20.3932" r="4.21349" />
+          <circle cx="4.21351" cy="9.60674" r="4.21349" />
+        </svg> Service name
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="govuk-width-container" >
+  <a href="./requirement-options.html" class="govuk-back-link">Back</a>
+</div>
+
+{% endblock %}
+
+{% block content %}
+
+<h1 class="govuk-heading-l">Header and footer</h1>
+
+<p class="govuk-body">This design is for services and webpages that only require a header. The header contains only the HMLR logo. <br><br> This design is for service pages that have no navigation or account links.</p>
+
+<h2 class="govuk-heading-s">Design work to be confirmed</h2>
+<ul class="govuk-list govuk-list--bullet">
+  <li>The colour of the header, if there is not set guidance on what colour the header should be from GDS then it will be black.</li>
+  <li>If the logo should be a link to the HM Land Registry landing page.</li>
+  <li>Design for hover, focus, active and visited states of the logo if it is a link.</li>
+  <li>The colour of the footer background and top border.</li>
+</ul>
+{% endblock %}
+
+{% block footer %}
+
+<footer class="govuk-footer govuk-footer--hmlr " role="contentinfo" style="background-color: #f4f8fb; border-top: 10px solid #1d70b8;">
+  <div class="govuk-width-container ">
+    <div class="govuk-footer__meta">
+      <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+      </div>
+      <div class="govuk-footer__meta-item">
+        <img src="/public/images/footer-logo.png" height="60px" style="margin-bottom:0px;">
+      </div>
+    </div>
+  </div>
+</footer>
+
+{% endblock %}
